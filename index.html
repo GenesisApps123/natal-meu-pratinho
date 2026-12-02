@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>A Grande Entrega de Natal — Meu Pratinho</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="phone-frame">
+    <!-- TELA INICIAL -->
+    <section id="screen-home" class="screen active">
+      <div class="top-tag">🎄 Diversão + Sabor = Mais Pratinho! 🎅</div>
+
+      <div class="brand-box">
+        <div class="hat">👨‍🍳</div>
+        <h1>
+          <span>A Grande Entrega de</span>
+          <strong>NATAL</strong>
+          <em>Meu Pratinho</em>
+        </h1>
+        <p>Desvie de ⛄ e 🌲, colete 🎁 e 🪙 e desafie seus amigos!</p>
+      </div>
+
+      <div class="home-buttons">
+        <button id="btn-start" class="btn btn-green btn-main">▶️ JOGAR AGORA</button>
+        <button id="btn-share-home" class="btn btn-cyan">📲 Compartilhar Jogo com Amigos</button>
+        <a id="btn-cardapio" class="btn btn-gold" href="https://example.com" target="_blank" rel="noopener">🍽️ Ver Cardápio Meu Pratinho</a>
+      </div>
+
+      <div class="mini-rules">
+        <span>🎁 +10 pts</span>
+        <span>🪙 +25 pts</span>
+        <span>⛄🌲 -1 ❤️</span>
+      </div>
+    </section>
+
+    <!-- TELA DO JOGO -->
+    <section id="screen-game" class="screen game-screen">
+      <div class="hud">
+        <div id="hud-lives" class="hud-pill">❤️❤️❤️</div>
+        <div id="hud-score" class="hud-pill hud-score">0 pts</div>
+        <button id="btn-restart-top" class="hud-btn" title="Reiniciar">🔄</button>
+      </div>
+
+      <canvas id="canvas" width="400" height="680"></canvas>
+
+      <div class="pad">
+        <button id="btn-left" class="pad-btn" aria-label="Esquerda">⬅️</button>
+        <button id="btn-right" class="pad-btn" aria-label="Direita">➡️</button>
+      </div>
+    </section>
+
+    <!-- TELA FINAL VIRAL -->
+    <section id="screen-end" class="screen">
+      <div class="end-card">
+        <h2>🎅 Fim de Jogo! 🎄</h2>
+        <p class="end-sub">Sua pontuação nesta rodada:</p>
+        <div id="final-score" class="final-score">0</div>
+        <p id="viral-phrase" class="viral-phrase"></p>
+
+        <button id="btn-whatsapp" class="btn btn-whatsapp btn-main">💬 Desafiar no WhatsApp</button>
+        <button id="btn-copy-share" class="btn btn-cyan">📋 Copiar Texto para Redes Sociais</button>
+        <button id="btn-play-again" class="btn btn-green">🔄 Jogar de Novo</button>
+        <button id="btn-back-home" class="btn btn-ghost">🏠 Voltar ao Início</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="game.js"></script>
+</body>
+</html>
