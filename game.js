@@ -1,5 +1,4 @@
 (() => {
-  // Substitua pelo número do WhatsApp de pedidos (formato internacional: 55 + DDD + número)
   const WHATSAPP_PEDIDOS_NUMBER = "558896444527";
 
   const screens = {
@@ -144,14 +143,12 @@
     c.height = 420;
     const g = c.getContext("2d");
 
-    // Fundo natalino em gradiente
     const grad = g.createLinearGradient(0, 0, c.width, c.height);
     grad.addColorStop(0, "#b91c1c");
     grad.addColorStop(1, "#7f1d1d");
     g.fillStyle = grad;
     g.fillRect(0, 0, c.width, c.height);
 
-    // Borda dourada tracejada interna
     g.strokeStyle = "#facc15";
     g.lineWidth = 6;
     g.setLineDash([16, 10]);
@@ -171,7 +168,6 @@
     g.font = "bold 26px system-ui, sans-serif";
     g.fillText(`Válido para usar no seu pedido • Pontuação: ${score} pts`, c.width / 2, 232);
 
-    // Caixa do código do cupom
     g.fillStyle = "#0f172a";
     g.fillRect(c.width / 2 - 210, 265, 420, 62);
     g.strokeStyle = "#facc15";
@@ -246,7 +242,6 @@
   async function sendCouponToOrderWhatsApp() {
     const message = getOrderCouponText();
 
-    // Em celulares compatíveis, tenta compartilhar o arquivo PNG junto com o texto
     if (lastCouponBlob && navigator.canShare && navigator.share) {
       const file = new File([lastCouponBlob], `${lastCouponCode.toLowerCase()}.png`, { type: "image/png" });
       if (navigator.canShare({ files: [file] })) {
@@ -261,7 +256,6 @@
       }
     }
 
-    // Abre o WhatsApp direto para o número de pedidos com a mensagem do cupom
     const cleanPhone = WHATSAPP_PEDIDOS_NUMBER.replace(/\D/g, "");
     const url = `https://wa.me/${cleanPhone}?text=${encodeURIComponent(message)}`;
     window.open(url, "_blank", "noopener");
@@ -290,12 +284,10 @@
   document.getElementById("btn-share-home").addEventListener("click", () => shareText(getChallengeText(false)));
   document.getElementById("btn-copy-share").addEventListener("click", () => shareText(getChallengeText(true)));
 
-  // Abre apenas o WhatsApp para escolher quem desafiar (sem número fixo de pedidos)
   document.getElementById("btn-whatsapp").addEventListener("click", () => {
     const url = "https://wa.me/?text=" + encodeURIComponent(getChallengeText(true));
     window.open(url, "_blank", "noopener");
   });
 
-  // Envia o cupom para o WhatsApp de pedidos
   document.getElementById("btn-send-coupon-order").addEventListener("click", sendCouponToOrderWhatsApp);
 })();
