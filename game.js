@@ -1,6 +1,6 @@
 (() => {
   // Substitua pelo número do WhatsApp de pedidos (formato internacional: 55 + DDD + número)
-  const WHATSAPP_PEDIDOS_NUMBER = "5511999999999";
+  const WHATSAPP_PEDIDOS_NUMBER = "558896444527";
 
   const screens = {
     home: document.getElementById("screen-home"),
