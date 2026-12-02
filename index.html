@@ -10,7 +10,7 @@
   <main class="phone-frame">
     <!-- TELA INICIAL -->
     <section id="screen-home" class="screen active">
-      <div class="top-tag">🎄 Diversão + Sabor = Meu Pratinho! 🎅</div>
+      <div class="top-tag">🎄 Diversão + Sabor = Mais Pratinho! 🎅</div>
 
       <div class="brand-box">
         <div class="hat">👨‍🍳</div>
@@ -25,7 +25,7 @@
       <div class="home-buttons">
         <button id="btn-start" class="btn btn-green btn-main">▶️ JOGAR AGORA</button>
         <button id="btn-share-home" class="btn btn-cyan">📲 Compartilhar Jogo com Amigos</button>
-        <a id="btn-cardapio" class="btn btn-gold" href="https://example.com" target="_blank" rel="noopener">🍽️ Ver Cardápio Meu Pratinho</a>
+        <a id="btn-cardapio" class="btn btn-gold" href="https://genesisapps123.github.io/meu-pratinho-app/" target="_blank" rel="noopener">🍽️ Ver Cardápio Meu Pratinho</a>
       </div>
 
       <div class="mini-rules">
@@ -51,15 +51,25 @@
       </div>
     </section>
 
-    <!-- TELA FINAL VIRAL -->
+    <!-- TELA FINAL VIRAL + CUPOM PNG -->
     <section id="screen-end" class="screen">
       <div class="end-card">
         <h2>🎅 Fim de Jogo! 🎄</h2>
-        <p class="end-sub">Sua pontuação nesta rodada:</p>
-        <div id="final-score" class="final-score">0</div>
+        <div class="end-score-row">
+          <span>Pontuação:</span>
+          <strong id="final-score">0</strong>
+        </div>
         <p id="viral-phrase" class="viral-phrase"></p>
 
-        <button id="btn-whatsapp" class="btn btn-whatsapp btn-main">💬 Desafiar no WhatsApp</button>
+        <div class="coupon-preview-box">
+          <img id="coupon-png-img" alt="Cupom de R$ 1,00 Meu Pratinho" />
+          <div class="coupon-actions">
+            <a id="btn-download-coupon" class="btn btn-small btn-gold" download="cupom-1-real-meu-pratinho.png">⬇️ Baixar PNG</a>
+            <button id="btn-send-coupon-order" class="btn btn-small btn-order">🍽️ Enviar Cupom no WhatsApp (Pedido)</button>
+          </div>
+        </div>
+
+        <button id="btn-whatsapp" class="btn btn-whatsapp">💬 Desafiar no WhatsApp</button>
         <button id="btn-copy-share" class="btn btn-cyan">📋 Copiar Texto para Redes Sociais</button>
         <button id="btn-play-again" class="btn btn-green">🔄 Jogar de Novo</button>
         <button id="btn-back-home" class="btn btn-ghost">🏠 Voltar ao Início</button>
