@@ -19,7 +19,7 @@ body {
 .phone-frame {
   width: 100%;
   max-width: 420px;
-  height: 700px;
+  height: 740px;
   background: linear-gradient(180deg, #163a6d 0%, #0b192c 100%);
   border-radius: 26px;
   border: 3px solid rgba(255, 255, 255, 0.22);
@@ -32,7 +32,7 @@ body {
   display: none;
   width: 100%;
   height: 100%;
-  padding: 20px;
+  padding: 18px;
   flex-direction: column;
   justify-content: space-between;
 }
@@ -110,8 +110,8 @@ h1 em {
   text-decoration: none;
   border: none;
   border-radius: 14px;
-  padding: 13px 16px;
-  font-size: 1rem;
+  padding: 11px 14px;
+  font-size: 0.95rem;
   font-weight: 800;
   color: #fff;
   cursor: pointer;
@@ -123,14 +123,21 @@ h1 em {
 }
 
 .btn-main {
-  padding: 16px;
-  font-size: 1.15rem;
+  padding: 15px;
+  font-size: 1.12rem;
+}
+
+.btn-small {
+  padding: 8px 10px;
+  font-size: 0.8rem;
+  border-radius: 10px;
 }
 
 .btn-green { background: linear-gradient(180deg, #22c55e, #15803d); }
 .btn-cyan { background: linear-gradient(180deg, #06b6d4, #0e7490); }
 .btn-gold { background: linear-gradient(180deg, #eab308, #a16207); }
 .btn-whatsapp { background: linear-gradient(180deg, #25d366, #128c7e); }
+.btn-order { background: linear-gradient(180deg, #dc2626, #991b1b); }
 .btn-ghost {
   background: rgba(255, 255, 255, 0.14);
   box-shadow: none;
@@ -217,31 +224,61 @@ h1 em {
   background: #ffffff;
   color: #0f172a;
   border-radius: 22px;
-  padding: 22px 18px;
+  padding: 14px;
   margin: auto 0;
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 8px;
   text-align: center;
 }
 
 .end-card h2 {
   color: #b91c1c;
-  font-size: 1.6rem;
+  font-size: 1.35rem;
 }
 
-.final-score {
-  font-size: 2.8rem;
+.end-score-row {
+  display: flex;
+  justify-content: center;
+  align-items: baseline;
+  gap: 8px;
+  font-size: 1rem;
+}
+
+.end-score-row strong {
+  font-size: 1.8rem;
   font-weight: 900;
   color: #15803d;
-  line-height: 1.1;
 }
 
 .viral-phrase {
-  font-size: 0.9rem;
+  font-size: 0.82rem;
   color: #334155;
   background: #fef9c3;
-  padding: 10px;
-  border-radius: 12px;
+  padding: 7px 10px;
+  border-radius: 10px;
   font-weight: 600;
+}
+
+.coupon-preview-box {
+  background: #fffbeb;
+  border: 2px dashed #d97706;
+  border-radius: 14px;
+  padding: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+#coupon-png-img {
+  width: 100%;
+  max-height: 175px;
+  object-fit: contain;
+  border-radius: 10px;
+}
+
+.coupon-actions {
+  display: grid;
+  grid-template-columns: 1fr 1.6fr;
+  gap: 6px;
 }
