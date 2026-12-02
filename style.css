@@ -56,44 +56,43 @@ body {
   background: linear-gradient(155deg, #b91c1c, #7f1d1d);
   border: 3px solid #facc15;
   border-radius: 22px;
-  padding: 20px 16px;
+  padding: 16px;
   text-align: center;
   box-shadow: 0 10px 24px rgba(0, 0, 0, 0.35);
 }
 
 .hat {
-  font-size: 2.2rem;
+  font-size: 2rem;
 }
 
 h1 span {
   display: block;
-  font-size: 0.95rem;
+  font-size: 0.92rem;
   color: #fde68a;
 }
 
 h1 strong {
   display: block;
-  font-size: 2.6rem;
+  font-size: 2.3rem;
   line-height: 1.05;
   color: #facc15;
   text-shadow: 0 3px 0 #450a0a;
 }
 
-h1 em {
-  display: inline-block;
-  margin-top: 6px;
-  font-style: normal;
-  background: #15803d;
-  color: #fff;
-  padding: 4px 14px;
-  border-radius: 999px;
-  font-size: 1rem;
-  font-weight: 800;
+.brand-logo {
+  display: block;
+  max-width: 235px;
+  max-height: 155px;
+  width: auto;
+  height: auto;
+  margin: 8px auto 0;
+  object-fit: contain;
+  filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.35));
 }
 
 .brand-box p {
-  margin-top: 10px;
-  font-size: 0.9rem;
+  margin-top: 8px;
+  font-size: 0.88rem;
   color: #fef9c3;
 }
 
